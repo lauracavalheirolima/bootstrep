@@ -1,0 +1,30 @@
+ATIVIDADE - BOOTSTRAP 5.3
+
+COMO EXECUTAR
+1. Extraia o arquivo ZIP.
+2. Abra a pasta atividade_bootstrap.
+3. Dê dois cliques no arquivo index.html ou abra-o pelo navegador.
+4. Mantenha a conexão com a internet ativa para carregar Bootstrap pelo CDN.
+
+ARQUIVOS
+- index.html: estrutura da página e componentes Bootstrap.
+- style.css: personalização visual complementar.
+- script.js: inicialização de Popovers e Tooltips e interação demonstrativa do botão.
+
+COMPONENTES INCLUÍDOS
+1. Accordion
+2. Alert
+3. Buttons
+4. Cards
+5. Carousel
+6. Collapse
+7. Dropdowns
+8. Popovers
+9. Progress
+10. Tooltips
+
+CONFIGURAÇÃO BOOTSTRAP
+A página usa Bootstrap 5.3.9 por CDN. O CSS foi incluído no <head> e o JavaScript bundle antes do fechamento do body. O bundle inclui Popper, necessário para Dropdowns, Popovers e Tooltips.
+
+Documentação oficial:
+https://getbootstrap.com/docs/5.3/getting-started/introduction/

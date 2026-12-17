@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Página demonstrativa dos componentes do Bootstrap 5.3">
+  <title>Explorando o Bootstrap 5.3</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">Bootstrap 5.3</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacao" aria-controls="menuNavegacao" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menuNavegacao">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#accordion">Accordion</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cards">Cards</a></li>
+          <li class="nav-item"><a class="nav-link" href="#carousel">Carousel</a></li>
+          <li class="nav-item"><a class="nav-link" href="#interativos">Interativos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="inicio" class="hero text-white text-center py-5">
+    <div class="container py-5">
+      <span class="badge text-bg-light text-primary mb-3">Atividade prática • Desenvolvimento Web</span>
+      <h1 class="display-4 fw-bold">Explorando o Bootstrap 5.3</h1>
+      <p class="lead mx-auto hero-text">Uma página demonstrativa com componentes prontos, responsivos e interativos.</p>
+      <a href="#componentes" class="btn btn-light btn-lg mt-3">Conhecer componentes</a>
+    </div>
+  </header>
+
+  <main class="container py-5" id="componentes">
+    <section class="mb-5" id="alertas">
+      <div class="section-heading"><span>01</span><div><h2>Alert</h2><p>Mensagens de aviso e retorno para o usuário.</p></div></div>
+      <div class="alert alert-success alert-dismissible fade show" role="alert">
+        <strong>Sucesso!</strong> O Bootstrap foi carregado corretamente nesta página.
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Fechar"></button>
+      </div>
+      <div class="alert alert-warning" role="alert"><strong>Atenção:</strong> este é um exemplo de alerta informativo.</div>
+    </section>
+
+    <section class="mb-5" id="botoes">
+      <div class="section-heading"><span>02</span><div><h2>Buttons</h2><p>Botões com diferentes cores e estilos.</p></div></div>
+      <div class="d-flex flex-wrap gap-2 align-items-center">
+        <button class="btn btn-primary" type="button">Primário</button>
+        <button class="btn btn-success" type="button">Sucesso</button>
+        <button class="btn btn-danger" type="button">Excluir</button>
+        <button class="btn btn-outline-secondary" type="button">Contorno</button>
+        <button class="btn btn-warning btn-lg" type="button">Destaque</button>
+        <button class="btn btn-primary" type="button" id="btnAcao">Clique aqui</button>
+      </div>
+      <p class="small text-secondary mt-2" id="retornoBotao" aria-live="polite"> </p>
+    </section>
+
+    <section class="mb-5" id="cards">
+      <div class="section-heading"><span>03</span><div><h2>Cards</h2><p>Cartões para agrupar informações relacionadas.</p></div></div>
+      <div class="row g-4">
+        <div class="col-md-4"><div class="card h-100 shadow-sm"><div class="card-art art-blue">HTML</div><div class="card-body"><h3 class="card-title h5">Estrutura</h3><p class="card-text">O HTML organiza os elementos e define a estrutura do conteúdo da página.</p><a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" class="btn btn-outline-primary" target="_blank" rel="noopener">Saber mais</a></div></div></div>
+        <div class="col-md-4"><div class="card h-100 shadow-sm"><div class="card-art art-purple">CSS</div><div class="card-body"><h3 class="card-title h5">Estilização</h3><p class="card-text">O CSS controla cores, espaçamentos, fontes e apresentação visual.</p><a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" class="btn btn-outline-primary" target="_blank" rel="noopener">Saber mais</a></div></div></div>
+        <div class="col-md-4"><div class="card h-100 shadow-sm"><div class="card-art art-orange">JS</div><div class="card-body"><h3 class="card-title h5">Interatividade</h3><p class="card-text">O JavaScript permite responder às ações do usuário e manipular a página.</p><a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" class="btn btn-outline-primary" target="_blank" rel="noopener">Saber mais</a></div></div></div>
+      </div>
+    </section>
+
+    <section class="mb-5" id="carousel">
+      <div class="section-heading"><span>04</span><div><h2>Carousel</h2><p>Apresentação de conteúdos em slides.</p></div></div>
+      <div id="carouselDemo" class="carousel slide rounded-4 overflow-hidden shadow" data-bs-ride="carousel">
+        <div class="carousel-indicators"><button type="button" data-bs-target="#carouselDemo" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button><button type="button" data-bs-target="#carouselDemo" data-bs-slide-to="1" aria-label="Slide 2"></button><button type="button" data-bs-target="#carouselDemo" data-bs-slide-to="2" aria-label="Slide 3"></button></div>
+        <div class="carousel-inner">
+          <div class="carousel-item active"><div class="slide-content slide-one"><div><span class="badge text-bg-light mb-2">Slide 1</span><h3>Design responsivo</h3><p>Conteúdo que se adapta a diferentes tamanhos de tela.</p></div></div></div>
+          <div class="carousel-item"><div class="slide-content slide-two"><div><span class="badge text-bg-light mb-2">Slide 2</span><h3>Componentes prontos</h3><p>Elementos reutilizáveis que aceleram o desenvolvimento.</p></div></div></div>
+          <div class="carousel-item"><div class="slide-content slide-three"><div><span class="badge text-bg-light mb-2">Slide 3</span><h3>Experiência interativa</h3><p>Recursos que tornam a navegação mais dinâmica.</p></div></div></div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselDemo" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Anterior</span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselDemo" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Próximo</span></button>
+      </div>
+    </section>
+
+    <section class="mb-5" id="accordion">
+      <div class="section-heading"><span>05</span><div><h2>Accordion</h2><p>Lista de painéis que podem ser expandidos ou recolhidos.</p></div></div>
+      <div class="accordion" id="accordionExemplo">
+        <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#painelUm" aria-expanded="true" aria-controls="painelUm">O que é Bootstrap?</button></h3><div id="painelUm" class="accordion-collapse collapse show" data-bs-parent="#accordionExemplo"><div class="accordion-body">Bootstrap é um framework front-end que oferece ferramentas CSS e JavaScript para criar interfaces responsivas.</div></div></div>
+        <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#painelDois" aria-expanded="false" aria-controls="painelDois">Para que serve?</button></h3><div id="painelDois" class="accordion-collapse collapse" data-bs-parent="#accordionExemplo"><div class="accordion-body">Ele facilita a criação de layouts, formulários, botões, menus e outros componentes de interface.</div></div></div>
+        <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#painelTres" aria-expanded="false" aria-controls="painelTres">É responsivo?</button></h3><div id="painelTres" class="accordion-collapse collapse" data-bs-parent="#accordionExemplo"><div class="accordion-body">Sim. O sistema de grid e as classes utilitárias ajudam a adaptar o conteúdo para celulares, tablets e computadores.</div></div></div>
+      </div>
+    </section>
+
+    <section class="mb-5" id="interativos">
+      <div class="section-heading"><span>06</span><div><h2>Collapse</h2><p>Exibe ou oculta um bloco de conteúdo.</p></div></div>
+      <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#conteudoOculto" aria-expanded="false" aria-controls="conteudoOculto">Mostrar / ocultar conteúdo</button>
+      <div class="collapse mt-3" id="conteudoOculto"><div class="card card-body bg-light">Este conteúdo aparece quando o botão é clicado. Clique novamente para recolher.</div></div>
+
+      <div class="row g-4 mt-3">
+        <div class="col-md-6">
+          <h2 class="h4 mb-3">Dropdowns</h2>
+          <div class="dropdown"><button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Abrir opções</button><ul class="dropdown-menu"><li><h6 class="dropdown-header">Menu de exemplo</h6></li><li><a class="dropdown-item" href="#cards">Ir para Cards</a></li><li><a class="dropdown-item" href="#carousel">Ir para Carousel</a></li><li><hr class="dropdown-divider"></li><li><a class="dropdown-item" href="#inicio">Voltar ao início</a></li></ul></div>
+        </div>
+        <div class="col-md-6">
+          <h2 class="h4 mb-3">Popovers e Tooltips</h2>
+          <div class="d-flex flex-wrap gap-2"><button type="button" class="btn btn-outline-primary" data-bs-toggle="popover" data-bs-title="Popover" data-bs-content="Este balão mostra informações adicionais ao clicar.">Clique para Popover</button><button type="button" class="btn btn-outline-success" data-bs-toggle="tooltip" data-bs-placement="top" title="Este é um Tooltip do Bootstrap.">Passe o mouse aqui</button></div>
+          <p class="small text-secondary mt-2">O Popover abre com clique; o Tooltip aparece ao passar o cursor ou focar o botão.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-5" id="progress">
+      <div class="section-heading"><span>07</span><div><h2>Progress</h2><p>Indicador visual de andamento de uma tarefa.</p></div></div>
+      <label for="progressoProjeto" class="form-label fw-semibold">Progresso do projeto: 75%</label>
+      <div class="progress" role="progressbar" aria-label="Progresso do projeto" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="height: 24px;"><div id="progressoProjeto" class="progress-bar progress-bar-striped progress-bar-animated" style="width: 75%">75%</div></div>
+    </section>
+
+    <section class="bg-light rounded-4 p-4 p-md-5 text-center">
+      <h2 class="h3">Todos os componentes apresentados!</h2>
+      <p class="text-secondary mb-3">Esta página utiliza Bootstrap 5.3 e inclui exemplos funcionais dos dez componentes solicitados.</p>
+      <a class="btn btn-primary" href="#inicio">Voltar ao topo</a>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-4"><div class="container"><p class="mb-1">Atividade prática — Bootstrap 5.3</p><small class="text-white-50">Desenvolvido para fins educacionais.</small></div></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
